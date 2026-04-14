@@ -1,0 +1,11 @@
+# Wokwi Configuration for VS Code
+# Smart Irrigation System - ESP32 Simulation
+
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+
+# Serial Monitor settings
+[[serial]]
+baud = 115200
